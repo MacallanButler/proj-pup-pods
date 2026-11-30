@@ -1,5 +1,5 @@
 import React from "react";
-import { ShieldAlert, Sparkles, Heart } from "lucide-react";
+import { ShieldAlert, Compass, Heart } from "lucide-react";
 import CtaBand from "@/components/CtaBand";
 
 export default function About() {
@@ -11,7 +11,7 @@ export default function About() {
         "Every material, lock system, and software protocol is built and redundantly tested to guarantee absolute pet security.",
     },
     {
-      icon: <Sparkles className="h-7 w-7 text-forest" />,
+      icon: <Compass className="h-7 w-7 text-forest" />,
       title: "Built for Real Life",
       description:
         "Designed to fit seamlessly into daily errands, integrating with weather API data and live mobile webcams.",

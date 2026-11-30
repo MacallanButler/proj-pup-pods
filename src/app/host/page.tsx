@@ -247,7 +247,7 @@ export default function Host() {
 
                 <div className="pt-4 border-t border-warm-gray-light/40 flex items-center justify-between">
                   <div className="text-left">
-                    <span className="block text-[10px] text-warm-gray font-sans uppercase">
+                    <span className="block text-xs text-warm-gray font-sans uppercase">
                       Est. revenue share (MTD)
                     </span>
                     <span className="text-xl font-serif font-bold text-ink">

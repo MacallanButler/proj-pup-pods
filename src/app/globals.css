@@ -5,9 +5,9 @@
   --color-ink: #2B2622;
   --color-forest: #3F5D48;
   --color-forest-hover: #314a39;
-  --color-terracotta: #C97C5D;
-  --color-terracotta-hover: #b46b4c;
-  --color-warm-gray: #8C8479;
+  --color-terracotta: #A8583B;
+  --color-terracotta-hover: #8F482F;
+  --color-warm-gray: #635C52;
   --color-warm-gray-light: #EBE7E0;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -26,4 +26,19 @@ body {
   background-color: var(--color-cream);
   color: var(--color-ink);
   font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

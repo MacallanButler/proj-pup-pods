@@ -53,7 +53,7 @@ const ProcessStrip: React.FC<ProcessStripProps> = ({ steps }) => {
                   {step.icon}
                 </div>
               </div>
-              <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-terracotta text-cream flex items-center justify-center text-[10px] font-bold font-serif shadow-sm">
+              <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-terracotta text-cream flex items-center justify-center text-xs font-bold font-serif shadow-sm">
                 {step.number}
               </span>
             </div>
